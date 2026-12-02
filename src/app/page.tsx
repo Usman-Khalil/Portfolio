@@ -38,18 +38,6 @@ export default function Home() {
 
   return (
     <main className="bg-[#121212] min-h-screen selection:bg-neutral-800 selection:text-white flex flex-col relative">
-      <a
-        href="#home"
-        aria-label="Usman Khalil home"
-        className="fixed top-5 left-5 md:top-6 md:left-8 z-[70] transition-transform hover:scale-105"
-      >
-        <img
-          src="/images/usman/logo.png"
-          alt="Usman Khalil logo"
-          className="h-12 w-12 md:h-14 md:w-14 rounded-xl border border-amber-300/30 object-cover shadow-lg"
-        />
-      </a>
-
       {/* Global Parallax Background */}
       <motion.div 
         style={{ y: backgroundY }}
