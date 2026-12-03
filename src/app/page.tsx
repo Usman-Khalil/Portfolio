@@ -76,6 +76,12 @@ export default function Home() {
             >
               Contact Me
             </button>
+            <a
+              href="/dev-profile"
+              className="px-6 py-3 bg-neutral-900/50 backdrop-blur-md border border-neutral-700 text-white rounded-full font-medium hover:bg-neutral-800 transition-colors text-sm md:text-base"
+            >
+              Coding Journey
+            </a>
             </div>
             </div>
             <img
